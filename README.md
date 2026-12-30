@@ -65,4 +65,8 @@ Este projeto foi desenvolvido como prática de programação em Java, explorando
 
 ---
 
+## 🎥 Demonstração
+
+![Christmas Terminal](assets/christmas-terminal.gif)
+
 **Feito com 🍫 e espírito natalino!**
