@@ -71,7 +71,7 @@ public class Main {
 
         // Escolha da cor da estrela (teste):
         System.out.println();
-        System.out.println("Escolha a cor da sua estrela:");
+        System.out.println("🔴 Escolha a cor da sua estrela:");
         System.out.println("1 - Amarelo");
         System.out.println("2 - Vermelho");
         System.out.println("3 - Azul");
