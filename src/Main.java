@@ -228,7 +228,7 @@ public class Main {
             }
         }
 
-        System.out.println("Até a próxima! Feliz Natal e Feliz Ano Novo!");
+        System.out.println(vermelho + "Até a próxima! Feliz Natal e Feliz Ano Novo!" + reset);
 
         scanner.close();
     }
